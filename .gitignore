@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Django
+db.sqlite3
+
+# The device data set is provided separately and stays out of version control,
+# wherever it is placed.
+device_data.sqlite3
+
+# OS artifacts
+.DS_Store

@@ -1,0 +1,6 @@
+# Backend runtime dependencies, pinned for reproducible installs.
+Django==6.0.7
+
+# Transitive dependencies, pinned so the environment is fully deterministic.
+asgiref==3.11.1
+sqlparse==0.5.5
